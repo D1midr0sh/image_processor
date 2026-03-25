@@ -1,0 +1,17 @@
+add_executable(
+    image_processor
+    image_processor.cpp
+    arg_parser.cpp
+    filters/base_filter.cpp
+    bmp_handler.cpp
+    filters/crop_filter.cpp
+    filters/negative_filter.cpp
+    filters/sharp_filter.cpp
+    filters/emboss_filter.cpp
+    filters/pixelify_filter.cpp
+    filters/grayscale_filter.cpp
+    filters/edge_filter.cpp
+    filters/blur_filter.cpp
+    image.cpp
+    pixel.cpp
+)
